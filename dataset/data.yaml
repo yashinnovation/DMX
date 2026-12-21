@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['MineGuard-Thermal - v15 2024-02-14 4-41pm']
+
+roboflow:
+  workspace: abbasaligulzari
+  project: landmine_detection-orignal_fyp
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/abbasaligulzari/landmine_detection-orignal_fyp/dataset/1
